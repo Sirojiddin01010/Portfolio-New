@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio website for Sirojiddin Najmiddinov, final-year Computer Science AI student."
+    />
+    <title>Sirojiddin Najmiddinov | CS AI Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="dark">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Portfolio home">
+        <span class="brand-mark">SN</span>
+        <span>Sirojiddin.dev</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+          <span class="toggle-track"><span class="toggle-thumb"></span></span>
+          <span class="theme-label">Dark</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#interests">Interests</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">Player 1 // Computer Science (AI)</p>
+          <h1>Sirojiddin Najmiddinov</h1>
+          <p class="hero-text">
+            I build AI, backend, and autonomous systems. I am a final-year Computer
+            Science (AI) student at the University of Hertfordshire, predicted 1st Class,
+            with experience delivering software for real students, a real autonomous race
+            vehicle, and national-scale transport IT systems.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Start projects</a>
+            <a class="button ghost" href="assets/Sirojiddin_Najmiddinov_CV.pdf" target="_blank" rel="noreferrer">
+              Download CV
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Retro game inspired portfolio screen">
+          <img src="assets/tech-visual.svg" alt="" />
+          <div class="status-panel">
+            <span class="status-dot"></span>
+            Seeking graduate software engineer, AI engineer, or backend developer roles
+          </div>
+        </div>
+      </section>
+
+      <section class="section snapshot" aria-label="Profile snapshot">
+        <div>
+          <span class="metric">1st</span>
+          <span>Predicted degree classification</span>
+        </div>
+        <div>
+          <span class="metric">21</span>
+          <span>Users validated Crichton</span>
+        </div>
+        <div>
+          <span class="metric">40+</span>
+          <span>UH Racing Autonomous team</span>
+        </div>
+        <div>
+          <span class="metric">200+</span>
+          <span>Staff supported through transport IT systems</span>
+        </div>
+      </section>
+
+      <section class="section about">
+        <div class="section-heading">
+          <p class="eyebrow">Profile</p>
+          <h2>Clean code, live systems, real users.</h2>
+        </div>
+        <p>
+          I write tested, maintainable software and enjoy working where algorithms meet
+          practical delivery. My recent work includes a Stanley path-tracking controller,
+          a skid-pad planner for a real autonomous race vehicle, a deployed AI support
+          system for ADHD self-assessment, and database/reporting work in public sector
+          transport infrastructure.
+        </p>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Quest log</h2>
+        </div>
+        <div class="filter-bar" aria-label="Project filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="ai">AI</button>
+          <button class="filter" type="button" data-filter="web">Web</button>
+          <button class="filter" type="button" data-filter="systems">Systems</button>
+          <button class="filter" type="button" data-filter="games">Games</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="ai">
+            <div class="project-topline">
+              <span>Boss Level // AI Web App</span>
+              <a href="https://github.com/Sirojiddin01010" target="_blank" rel="noreferrer" aria-label="Open GitHub profile">-&gt;</a>
+            </div>
+            <h3>Crichton - AI-Based ADHD Support System</h3>
+            <p>
+              Designed and deployed a full-stack AI application for ADHD self-assessment
+              and personalised symptom management, integrating React, Flask, and an LLM API.
+            </p>
+            <ul class="score-list">
+              <li>Sole developer across requirements, architecture, frontend, backend, and AI integration.</li>
+              <li>Grounded screening in ASRS methodology with unit and integration tests before release.</li>
+              <li>Validated with 21 users, 100% satisfaction, and 10 daily active users post-launch.</li>
+            </ul>
+            <div class="tags">
+              <span>React</span>
+              <span>Python</span>
+              <span>Flask</span>
+              <span>GenAI</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems">
+            <div class="project-topline">
+              <span>Vehicle AI // Controls</span>
+              <a href="https://www.uh-racing.co.uk/" target="_blank" rel="noreferrer" aria-label="Open UH Racing website">-&gt;</a>
+            </div>
+            <h3>UH Racing Autonomous Controller</h3>
+            <p>
+              Implemented a Stanley path-tracking controller and skid-pad event planner
+              for the Dynamic Driving Task sub-team.
+            </p>
+            <ul class="score-list">
+              <li>Algorithms run on the vehicle during live Formula Student AI competition work.</li>
+              <li>Contributed within a 40-strong team covering planning, control, localisation, and SLAM.</li>
+              <li>Worked with real-time constraints, resilience, and safety-critical engineering practices.</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span>
+              <span>Control</span>
+              <span>Planning</span>
+              <span>Autonomous systems</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="games">
+            <div class="project-topline">
+              <span>Arcade Stage // Team Lead</span>
+              <a href="https://github.com/Sirojiddin01010" target="_blank" rel="noreferrer" aria-label="Open GitHub profile">-&gt;</a>
+            </div>
+            <h3>Interactive Multi-Game Web Platform</h3>
+            <p>
+              Led a team of four to design and ship a multi-game web platform featuring
+              Chess and Tic-Tac-Toe within a six-week academic deadline.
+            </p>
+            <ul class="score-list">
+              <li>Architected modular Python game logic for rules, moves, and state management.</li>
+              <li>Integrated game logic with the web frontend and coordinated Git branching.</li>
+              <li>Ran code reviews and delivery planning for the team.</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>C</span>
+              <span>Git</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-topline">
+              <span>Infrastructure // Data</span>
+              <a href="#experience" aria-label="Jump to experience">-&gt;</a>
+            </div>
+            <h3>Transport Infrastructure Reporting</h3>
+            <p>
+              Supported relational databases and enterprise systems underpinning
+              Uzbekistan's national digital transport infrastructure.
+            </p>
+            <ul class="score-list">
+              <li>Worked across systems used by multiple government departments serving 200+ staff.</li>
+              <li>Supported deployment and configuration of enterprise software systems.</li>
+              <li>Produced analytical reports for operational decision-making.</li>
+            </ul>
+            <div class="tags">
+              <span>SQL</span>
+              <span>Databases</span>
+              <span>Reports</span>
+              <span>Public sector IT</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Campaign history</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <span class="timeline-date">Jan. 2026 - Present</span>
+            <h3>Autonomous Systems Engineer // UH Racing Autonomous</h3>
+            <p>
+              Building planning and control software for a Formula Student AI autonomous
+              vehicle team in Hatfield, UK.
+            </p>
+          </article>
+          <article>
+            <span class="timeline-date">Jun. 2025 - Sep. 2025</span>
+            <h3>Information Technology Intern // Ministry of Transport of Uzbekistan</h3>
+            <p>
+              Maintained relational databases, supported enterprise software deployments,
+              and produced analytical reports for senior operational decisions.
+            </p>
+          </article>
+          <article>
+            <span class="timeline-date">Jun. 2024 - Present</span>
+            <h3>Front of House Team Member // Wagamama</h3>
+            <p>
+              Served 100+ covers daily while managing full-time university studies,
+              building reliability, communication, and time management under pressure.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section interests" id="interests">
+        <div class="section-heading">
+          <p class="eyebrow">Interests</p>
+          <h2>Power-ups I keep collecting</h2>
+        </div>
+        <div class="interest-list">
+          <article>
+            <span>01</span>
+            <h3>Autonomous systems</h3>
+            <p>Planning, control, localisation, SLAM, and resilient software for moving systems.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>AI products</h3>
+            <p>Practical GenAI features, recommendation logic, and user-facing ML tools.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Backend engineering</h3>
+            <p>APIs, databases, testing, Docker, and reliable services that survive real use.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Game logic</h3>
+            <p>Rules engines, state management, turn systems, and tight interactive interfaces.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills" aria-label="Technical skills">
+        <div class="section-heading">
+          <p class="eyebrow">Inventory</p>
+          <h2>Technical toolkit</h2>
+        </div>
+        <div class="skill-cloud">
+          <span>Java</span>
+          <span>Python</span>
+          <span>SQL</span>
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>Kotlin</span>
+          <span>.NET</span>
+          <span>React</span>
+          <span>Node.js</span>
+          <span>Flask</span>
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Git</span>
+          <span>Docker</span>
+          <span>AWS</span>
+          <span>Relational databases</span>
+          <span>CS50</span>
+          <span>Python Programming</span>
+        </div>
+      </section>
+
+      <section class="section cv" id="cv">
+        <div class="section-heading">
+          <p class="eyebrow">CV</p>
+          <h2>Character sheet</h2>
+        </div>
+        <div class="cv-layout">
+          <div class="timeline">
+            <article>
+              <span class="timeline-date">Sep. 2023 - Jul. 2026 expected</span>
+              <h3>BSc (Hons) Computer Science (AI) // University of Hertfordshire</h3>
+              <p>
+                Relevant modules include Algorithms and Data Structures, Large-Scale
+                Programming, Machine Learning and Neural Computing, Advanced AI, Software
+                Architecture, Operating Systems and Networks, and Database Systems.
+              </p>
+            </article>
+            <article>
+              <span class="timeline-date">Certifications</span>
+              <h3>CS50 // Harvard University + Python Programming // Udemy</h3>
+              <p>
+                Additional learning focused on programming fundamentals, problem solving,
+                and practical Python development.
+              </p>
+            </article>
+            <article>
+              <span class="timeline-date">Languages</span>
+              <h3>English, Russian, French, Uzbek</h3>
+              <p>Fluent across all four languages, useful for multicultural teams and stakeholders.</p>
+            </article>
+          </div>
+          <aside class="cv-panel">
+            <h3>Role targets</h3>
+            <p>Graduate software engineer, AI engineer, or backend developer.</p>
+            <a class="button primary" href="cv.html">Open web CV</a>
+            <a class="button ghost" href="assets/Sirojiddin_Najmiddinov_CV.pdf" target="_blank" rel="noreferrer">
+              Open PDF CV
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Ready for the next level.</h2>
+        </div>
+        <div class="contact-links">
+          <a href="tel:+447308428717">07308428717</a>
+          <a href="mailto:serj.najmiddinov@gmail.com">serj.najmiddinov@gmail.com</a>
+          <a href="https://linkedin.com/in/sirojiddin-najmiddinov" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/Sirojiddin01010" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Sirojiddin Najmiddinov</span>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
